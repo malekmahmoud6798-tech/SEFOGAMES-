@@ -1,10 +1,4 @@
-from pathlib import Path
-import base64
-
-img_path = Path("/mnt/data/pngtree-duel-cartoon-red-blue-vs-lightning-background-image_970690.webp")
-img_b64 = base64.b64encode(img_path.read_bytes()).decode("ascii")
-
-html = r'''<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
@@ -132,8 +126,4 @@ footer b{font:900 11px Orbitron;color:#d6bd79}
   <footer>POWERED BY <b>PYRAMIDS GAMES</b><br><br>© 2026 ALL RIGHTS RESERVED</footer>
 </main>
 </body>
-</html>'''
-
-out = Path("/mnt/data/pyramids_games_maintenance.html")
-out.write_text(html, encoding="utf-8")
-print(f"تم إنشاء الصفحة: {out.name} — الحجم {out.stat().st_size/1024:.1f} KB")
+</html>
